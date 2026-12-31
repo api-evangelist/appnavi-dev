@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-APP NAVI is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://appnavi.dev/
+APP NAVI is a platform that connects indie‑made applications with their users, offering a curated marketplace for AI‑driven and other innovative apps. It provides developers with tools, guides, and an API to list, discover, and manage apps, while users can browse categories, read FAQs, and access privacy and security information. The service emphasizes community‑focused discovery, transparent pricing, and robust documentation to support small teams and creators in reaching a broader audience.
+
+**Areas:** Company · Marketplace · AI · IndieApps · Discovery
+
+## APP NAVI on APIs.io
+
+Everything profiled for APP NAVI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/appnavi-dev/](https://apis.io/providers/appnavi-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [APP NAVI Ads.json API](https://apis.io/apis/appnavi-dev/appnavi-dev-ads-json-api/) — The Ads.json API from APP NAVI, for ads.json.
+- [APP NAVI Apps API](https://apis.io/apis/appnavi-dev/appnavi-dev-apps-api/) — The Apps API from APP NAVI, for apps.
+- [APP NAVI Apps.json API](https://apis.io/apis/appnavi-dev/appnavi-dev-apps-json-api/) — The Apps.json API from APP NAVI, for apps.json.
+- [APP NAVI Categories.json API](https://apis.io/apis/appnavi-dev/appnavi-dev-categories-json-api/) — The Categories.json API from APP NAVI, for categories.json.
+- [APP NAVI Developers API](https://apis.io/apis/appnavi-dev/appnavi-dev-developers-api/) — The Developers API from APP NAVI, for developers.
+- [APP NAVI Developers.json API](https://apis.io/apis/appnavi-dev/appnavi-dev-developers-json-api/) — The Developers.json API from APP NAVI, for developers.json.
+- [APP NAVI Ranking API](https://apis.io/apis/appnavi-dev/appnavi-dev-ranking-api/) — The Ranking API from APP NAVI, for ranking.
+- [APP NAVI Ratings API](https://apis.io/apis/appnavi-dev/appnavi-dev-ratings-api/) — The Ratings API from APP NAVI, for ratings.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [APP NAVI Agentic Access](https://apis.io/agentic-access/appnavi-dev/appnavi-dev-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [App](https://apis.io/schemas/appnavi-dev/appnavi-dev-app/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Appnavi Dev Context](https://apis.io/jsonld/appnavi-dev/appnavi-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [APP NAVI API Rules](https://apis.io/rules/appnavi-dev/appnavi-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [APP NAVI Domain Security](https://apis.io/security/appnavi-dev/appnavi-dev-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://appnavi.dev/)
+- [Documentation](https://appnavi.dev/en/guides/)
+- [Getting started](https://appnavi.dev/en/faq/)
+- [API reference](https://appnavi.dev/openapi.json)
+- [Security](https://appnavi.dev/en/categories/security/)
+- [Terms of service](https://appnavi.dev/en/terms/)
+- [Privacy policy](https://appnavi.dev/en/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 41.7** — developing · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 51.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 34.2 |
+| Access clarity | 17.0 |
+
+**Agent readiness 24.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 18.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/appnavi-dev/](https://apis.io/providers/appnavi-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for APP NAVI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/appnavi-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
